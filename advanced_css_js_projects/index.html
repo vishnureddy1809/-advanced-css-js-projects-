@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Styling and JavaScript</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Responsive Media + Carousel + API</h1>
+
+  <!-- Media Queries Example -->
+  <div class="responsive-box">
+    Resize the browser window to see background and font change!
+  </div>
+
+  <hr>
+
+  <!-- Image Carousel -->
+  <h2>Image Carousel</h2>
+  <div class="carousel-container">
+    <button onclick="prevImage()">❮</button>
+    <img id="carousel-image" src="image/img1.jpg" alt="Carousel Image">
+    <button onclick="nextImage()">❯</button>
+  </div>
+
+  <hr>
+
+  <!-- API Data -->
+  <h2>Weather Information (API)</h2>
+  <button onclick="getWeather()">Get Current Weather (Delhi)</button>
+  <p id="weather"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
